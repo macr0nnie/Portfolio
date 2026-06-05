@@ -3,267 +3,493 @@
 
 <head>
   <meta charset="UTF-8" />
-  <title>Ronniesha Tirumalasetty Home Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ronniesha Tirumalasetty — Full Stack Software Developer specialising in Angular, .NET, and AI/ML. Based in Chester Springs, PA." />
+  <title>Ronniesha Tirumalasetty — Full Stack Developer</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Rampart+One&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;600;700;800&display=swap" rel="stylesheet" />
 </head>
 
 <body>
-  <aside class="sidebar">
+
+  <!-- Skip to main content for screen readers / keyboard users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ── SIDEBAR ──────────────────────────── -->
+  <aside class="sidebar" aria-label="Site navigation">
+    <img class="library-card-image" src="static/instaprofile.jpg" alt="Photo of Ronniesha Tirumalasetty">
     <nav>
       <ul>
-        <img class="library-card-image" src="static/instaprofile.jpg" alt="">
-        <li><a href="#about">About Me</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#contact">LinkedIn</a></li>
-        <li><a href="https://macronnie.itch.io/">Itch.io</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#gallery">Art</a></li>
+        <li><a href="https://www.linkedin.com/in/ronniesha" target="_blank" rel="noopener" aria-label="LinkedIn profile (opens in new tab)">LinkedIn</a></li>
+        <li><a href="https://github.com/macr0nnie" target="_blank" rel="noopener" aria-label="GitHub profile (opens in new tab)">GitHub</a></li>
+        <li><a href="https://macronnie.itch.io/" target="_blank" rel="noopener" aria-label="Itch.io profile (opens in new tab)">Itch.io</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </aside>
-  <header>
-    <h1 class="WebpageHeading">Welcome to Ronniesha’s Portfolio</h1>
 
-  </header>
+  <main id="main-content">
 
-
-  <section id="about">
-    <div class="containera">
-      <img src="static/purpleclouds.jpg" style="width: 90%; margin: left 3px;">
-      <div class="element-1">
-        <div class="about-text ">
-          <p>Hi, I'm Ronniesha. Welcome to my portfolio!
-            <br> I'm and artist and developer!
-            <br> I am a information technology major!<br>I studied at Penn State University.
-            <br>
-
-    <div class="paddingtop">
-      <button class="learn-more " > 
-        <a href="static/RonnieshaTirumalasettyResume.docx ">
-        Resume
-      </a>
-      </button>
-    </div>
-            
-          </p>
-        </div>
+    <!-- ── HERO ─────────────────────────────── -->
+    <header>
+      <div class="hero-badge" aria-label="Employment status">
+        <span class="badge-dot" aria-hidden="true"></span>
+        Open to full-time roles
       </div>
-   
-
-    </div>
-
-  </section>
-
-  <section id="experience">
-   
-    <div id="col">
-      <div class="experience-card">
-        <h3 class="job-title">DevOps Intern</h3>
-        <p class="company">Aaron Bux Financial</p>
-        <p class="date">November 2023</p>
-        <ul class="job-description">
-          <li>Worked on CI/CD pipelines</li>
-          <li>Hands-on experience with setting up and maintaining virtual machines</li>
-          <li>Developed technical documentation for software applications</li>
-          <li>Assist in containerizing applications</li>
-         
-        </ul>
+      <h1 class="WebpageHeading">Ronniesha Tirumalasetty</h1>
+      <p class="hero-subtitle">Full Stack Developer &nbsp;·&nbsp; .NET &amp; Angular &nbsp;·&nbsp; AI / ML &nbsp;·&nbsp; Unity</p>
+      <div class="hero-ctas" role="group" aria-label="Quick links">
+        <a href="static/RonnieshaTirumalasettyResume.docx" class="cta-btn cta-primary" download>
+          Download Resume
+        </a>
+        <a href="https://github.com/macr0nnie" target="_blank" rel="noopener" class="cta-btn cta-secondary" aria-label="GitHub (opens in new tab)">
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/ronniesha" target="_blank" rel="noopener" class="cta-btn cta-secondary" aria-label="LinkedIn (opens in new tab)">
+          LinkedIn
+        </a>
       </div>
-    </div>
+    </header>
 
-    <div id="col">
-      <div class="experience-card">
-        <h3 class="job-title">IT Corporate Functions Intern</h3>
-        <p class="company">Endo Pharmaceuticals, Malvern, PA</p>
-        <p class="date">May 2023 - August 2023</p>
-        <ul class="job-description">
-          <li>Developed technical documentation for software applications</li>
-          <li>Created data visualizations from 10,000 fields in ServiceNow</li>
-          <li>Translated technical information for non-technical stakeholders</li>
-          <li>Collaborated on browser extension management using Microsoft Intune</li>
-          <li>Automated workflows with Python, enhancing efficiency</li>
-        </ul>
-      </div>
-    </div>
-   
-    <div id="col">
-      <div class="experience-card">
-        <h3 class="job-title">Student Teacher</h3>
-        <p class="company">Microsoft TEALS Technology and Education Program</p>
-        <p class="date">September 2022 – May 2023</p>
-        <ul class="job-description">
-          <li>Led Java programming lessons for AP Computer Science students</li>
-          <li>Designed instructional materials for diverse learning styles</li>
-          <li>Facilitated hands-on coding exercises in a supportive environment</li>
-        </ul>
-      </div>
-    </div>
-    </div>
-  </section>
-
-<!--Updaded 4 Squared Projects Section-->
-  <section id="projects">
-    <div class="container-projects">
-      <div class="grid-row">
-        <div class="grid-cell">
-        </div>
-      </div>
-      <div class="grid-row">
-        <div class="grid-cell">
-          <div class="project-card">
-            <img src="static/UI.png" alt="Capstone Project" class="project-image">
-            <div class="project-info">
-              <h3 class="project-title">Capstone Project</h3>
-              <p class="project-description">Updated the school user interface design, enhancing user experience and
-                accessibility.</p>
-       
-            </div>
+    <!-- ── ABOUT ─────────────────────────────── -->
+    <section id="about" aria-labelledby="about-heading">
+      <h2 class="section-heading" id="about-heading">About Me</h2>
+      <div class="containera">
+        <img src="static/purpleclouds.jpg" alt="Abstract purple clouds" style="width:100%;">
+        <div class="element-1">
+          <div class="about-text">
+            <p>
+              I'm Ronniesha — I write C# and TypeScript for a living, and Unity and ML.NET for fun.
+            </p>
+            <p style="margin-top: 16px;">
+              Right now I'm the sole engineer on <strong>CerebraOne</strong>, a full-stack enterprise intranet at Cerebra Consulting — handling everything from the SQL Server schema and Azure AD authentication to the Angular 18 front-end and CI/CD pipelines. Before that I automated IT security workflows at Endo Pharmaceuticals and taught AP Computer Science through Microsoft TEALS.
+            </p>
+            <p style="margin-top: 16px;">
+              On the side I'm building an ML stock predictor in .NET and a gamified focus app in Unity. I also make 3D art — the interactive bookshelf in the Skills section is one of mine, built in Spline.
+            </p>
+            <p style="margin-top: 16px;" class="about-meta">
+              Penn State University &nbsp;·&nbsp; B.S. Information Technology &nbsp;·&nbsp; GPA 3.81 &nbsp;·&nbsp; May 2024
+            </p>
           </div>
         </div>
-        <div class="grid-cell">
-          <div class="project-card">
-            <img src="static/database-1954920_640.webp" alt="Cloud Project" class="project-image">
-            <div class="project-info">
-              <h3 class="project-title">Student Database Application</h3>
-              <p class="project-description">Created a database with student data. Used MySql and created visualizations
-                using Tablau.</p>
-          
-            </div>
-          </div>
-        </div>
-        <div class="grid-cell">
-          <div class="project-card">
-            <img src="static/document-428333_960_720.jpg" alt="Cloud Project" class="project-image">
-            <div class="project-info">
-              <h3 class="project-title">Penn State Security Memo</h3>
-              <p class="project-description"> Followed NIST guidelines and Penn State Guidelines to create an 11 page
-                memo for recomendations the new proposed campus IT deparment.</p>
-             
-            </div>
-          </div>
-        </div>
-        <div class="grid-cell">
-          <div class="project-card">
-            <img src="static/OIP.jpeg" alt="Cloud Project" class="project-image">
-            <div class="project-info">
-              <h3 class="project-title">E-Commerce Storefront</h3>
-              <p class="project-description">Created a functional E-Commerce Webstite using React. </p>
-              
-            </div>
-          </div>
-      
-      </div>
-      
-    </div>
-  
-<!-- Spline Viewer and Skills-->
-
-  <section id="skills">
-    <section id="col">
-
-      <p style="padding-bottom: 20pt;"> Hi these are my skills. <br> Hover over the books to see them! I created this interactive bookshelf using Spline3D. </p>
-      <div class="skills-viewer">
-        <spline-viewer url="https://prod.spline.design/M-2ESSn60ZHgdK0p/scene.splinecode"></spline-viewer>
       </div>
     </section>
-  
-    <section id="col" class="flex">
 
-      <p>Here are the skills listed!</p>
-      <div class="comments backgroundcard"> Web Development </div>
-      <div class="comments backgroundcard"> Game Development </div>
-      <div class="comments backgroundcard"> R Programming </div>
-      <div class="comments backgroundcard"> Python </div>
-      <div class="comments backgroundcard"> Communiction </div>
-      <div class="comments backgroundcard"> Game Development </div>
-      <div class="comments backgroundcard"> DevOps</div>
-  
-  
+    <!-- ── EXPERIENCE ────────────────────────── -->
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 class="section-heading" id="experience-heading">Experience</h2>
+
+      <div class="col">
+        <div class="experience-card">
+          <div class="experience-header">
+            <div>
+              <h3 class="job-title">Software Developer</h3>
+              <p class="company">Cerebra Consulting — ABM Client</p>
+            </div>
+            <span class="exp-badge exp-current">Current</span>
+          </div>
+          <p class="date">April 2025 – Present &nbsp;·&nbsp; Malvern, PA</p>
+          <ul class="job-description">
+            <li>Sole engineer on <strong>CerebraOne</strong> — designed, built, and deployed a multi-module enterprise intranet from scratch covering design, backend, frontend, auth, and DevOps</li>
+            <li>Designed a normalised SQL Server schema for complex org hierarchies and multi-client relationships across three RBAC tiers (Employee, HR, Admin)</li>
+            <li>Implemented OAuth 2.0 / OIDC via Azure AD and MSAL Angular with page-level, column-level, and hierarchical view restrictions</li>
+            <li>Built a KPI dashboard with real-time visualisations using APEX Charts and PrimeNG</li>
+            <li>Configured Azure DevOps YAML CI/CD pipelines with automated EF Core migrations across dev and production</li>
+            <li>Engineered a reusable Angular 18 component library with custom PrimeNG theming and lazy-loaded modules</li>
+          </ul>
+          <div class="exp-tags" aria-label="Technologies used">
+            <span class="exp-tag">Angular 18</span>
+            <span class="exp-tag">.NET Core</span>
+            <span class="exp-tag">SQL Server</span>
+            <span class="exp-tag">Azure AD</span>
+            <span class="exp-tag">Azure DevOps</span>
+            <span class="exp-tag">C#</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="experience-card">
+          <h3 class="job-title">AWS DevOps Volunteer</h3>
+          <p class="company">Aaronbux Fintech App</p>
+          <p class="date">November 2024 – April 2025</p>
+          <ul class="job-description">
+            <li>Configured AWS infrastructure for Android app deployment</li>
+            <li>Assigned IAM policies to enforce least-privilege access across the platform</li>
+            <li>Managed CI/CD pipelines via YAML configuration</li>
+          </ul>
+          <div class="exp-tags" aria-label="Technologies used">
+            <span class="exp-tag">AWS</span>
+            <span class="exp-tag">IAM</span>
+            <span class="exp-tag">CI/CD</span>
+            <span class="exp-tag">YAML</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="experience-card">
+          <h3 class="job-title">IT Corporate Functions Intern</h3>
+          <p class="company">Endo Pharmaceuticals</p>
+          <p class="date">May 2023 – August 2023 &nbsp;·&nbsp; Malvern, PA</p>
+          <ul class="job-description">
+            <li>Wrote Python scripts to automate identity lifecycle workflows via the Okta REST API — cut manual provisioning time for the IT security team</li>
+            <li>Configured Microsoft Intune policies for browser extension management across enterprise endpoints</li>
+            <li>Generated operational reports from ServiceNow and maintained technical documentation for in-house software</li>
+          </ul>
+          <div class="exp-tags" aria-label="Technologies used">
+            <span class="exp-tag">Python</span>
+            <span class="exp-tag">Okta API</span>
+            <span class="exp-tag">Intune</span>
+            <span class="exp-tag">ServiceNow</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="experience-card">
+          <h3 class="job-title">Student Teacher</h3>
+          <p class="company">Microsoft TEALS Technology and Education Program</p>
+          <p class="date">September 2022 – May 2023</p>
+          <ul class="job-description">
+            <li>Led Java lessons for AP Computer Science students — algorithms, data structures, and OOP</li>
+            <li>Developed course materials and guided students through hands-on coding exercises</li>
+          </ul>
+          <div class="exp-tags" aria-label="Technologies used">
+            <span class="exp-tag">Java</span>
+            <span class="exp-tag">Teaching</span>
+          </div>
+        </div>
+      </div>
     </section>
-  </section>
 
-  <!---update with the images-->
-  <section id="gallery">
+    <!-- ── PROJECTS ───────────────────────────── -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 class="section-heading" id="projects-heading">Projects</h2>
+      <div class="container-projects">
+        <div class="grid-row">
 
-    <H2 class="comments">My Art!</H2>
-
-    <div class="gallery-grid-container">
-      <div class="art-img">
-        <img src="static/testing.png">
-        <p> This is a 3D render for a music store simulator</p>
-      </div>
-      <div class="art-img">
-        <img src="static/sketch.jpg">
-        <p>Mini-Concept Art</p>
-      </div>
-      <div class="art-img">
-        <img src="static/yFmWQe.png">
-        <p>More game UI</p>
-      </div>
-      <div class="art-img">
-        <img src="static/9QbiXQ.png">
-        <p>Can you tell i love plants</p>
-      </div>
-     
-      <div class="art-img">
-        <img src="static/floors.png">
-        <p>The Donut</p>
-      </div>
-      <div class="art-img">
-        <img src="static/image.png">
-      </div>
-      <div class="art-img">
-        <img src="static/music.png">
-      </div>
-      <div class="art-img">
-        <img src="static/platforms.png">
-      </div>
-      <div class="art-img">
-        <img src="static/extras.png">
-        <p>Other materials</p>
-      </div>
-
-    </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="formbg">
-      <div class="Form">
-        <form id="contactForm">
-          <h2>Contact Me</h2>
-          <div class="form-group">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required />
+          <div class="grid-cell">
+            <article class="project-card">
+              <img src="static/cars.png" alt="Screenshot of stock market predictor dashboard" class="project-image">
+              <div class="project-info">
+                <h3 class="project-title">Stock Market Predictor</h3>
+                <p class="project-status">In Progress &nbsp;·&nbsp; 2025</p>
+                <p class="project-description">Supervised ML model that predicts directional buy/sell signals from historical OHLCV data. I engineered the feature pipeline myself — rolling windows, moving average crossovers, volatility indicators — then benchmarked FastTree, SDCA, and LightGBM against each other by F1 score.</p>
+                <div class="tech-stack" aria-label="Technologies">
+                  <span class="tech-tag">C#</span>
+                  <span class="tech-tag">ML.NET</span>
+                  <span class="tech-tag">.NET Core</span>
+                </div>
+              </div>
+            </article>
           </div>
-          <div class="form-group">
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required />
+
+          <div class="grid-cell">
+            <article class="project-card">
+              <img src="static/testing.png" alt="Lofi Life game screenshot — isometric room with focus timer" class="project-image">
+              <div class="project-info">
+                <h3 class="project-title">Lofi Life</h3>
+                <p class="project-status">In Progress &nbsp;·&nbsp; 2025</p>
+                <p class="project-description">A Unity productivity app that gives you in-game rewards for staying focused. Seven interconnected game systems (timer, currency, story, camera, etc.), a grid-based room you decorate as you earn, and a Chrome extension that blocks distracting sites and syncs with the desktop app.</p>
+                <div class="tech-stack" aria-label="Technologies">
+                  <span class="tech-tag">Unity</span>
+                  <span class="tech-tag">C#</span>
+                  <span class="tech-tag">Chrome Extension API</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+              </div>
+            </article>
           </div>
-          <div class="form-group">
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" required></textarea>
+
+          <div class="grid-cell">
+            <article class="project-card">
+              <img src="static/image.png" alt="Fitness RPG concept art — map with quest markers" class="project-image">
+              <div class="project-info">
+                <h3 class="project-title">Fitness RPG</h3>
+                <p class="project-status">In Development &nbsp;·&nbsp; 2026</p>
+                <p class="project-description">Location-based mobile RPG where real steps and GPS movement power your in-game character. Integrates Apple HealthKit and Android Health Connect for live fitness data, with a server-authoritative Nakama backend handling PvP, leaderboards, and anti-cheat validation.</p>
+                <div class="tech-stack" aria-label="Technologies">
+                  <span class="tech-tag">Unity 6</span>
+                  <span class="tech-tag">C#</span>
+                  <span class="tech-tag">Nakama</span>
+                  <span class="tech-tag">Mapbox SDK</span>
+                  <span class="tech-tag">TypeScript</span>
+                  <span class="tech-tag">Firebase</span>
+                </div>
+              </div>
+            </article>
           </div>
-          <button class="learn-more" type="submit">Send </button>
-        </form>
+
+          <div class="grid-cell">
+            <article class="project-card">
+              <img src="static/UI.png" alt="Penn State student portal redesign wireframe" class="project-image">
+              <div class="project-info">
+                <h3 class="project-title">Student Portal Redesign</h3>
+                <p class="project-status">Penn State IST 440W &nbsp;·&nbsp; Spring 2024</p>
+                <p class="project-description">Led the UX process end-to-end — stakeholder interviews, Figma prototypes, usability tests with 10 students. Hit a 95% task-completion rate and measured a 20% improvement in effectiveness scores. Received an A+ from the panel review.</p>
+                <div class="tech-stack" aria-label="Technologies">
+                  <span class="tech-tag">Figma</span>
+                  <span class="tech-tag">HTML / CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <p id="col">Thanks for visiting!</p>
+    <!-- ── SKILLS ─────────────────────────────── -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 class="section-heading" id="skills-heading">Skills</h2>
 
+      <div class="skills-col">
+        <p class="skills-hint">Hover over the books to explore — built in Spline3D.</p>
+        <div class="skills-viewer">
+          <div class="spline-placeholder" id="splinePlaceholder" aria-hidden="true">
+            <span>Loading interactive bookshelf...</span>
+          </div>
+          <spline-viewer url="https://prod.spline.design/M-2ESSn60ZHgdK0p/scene.splinecode" aria-label="Interactive 3D bookshelf showing skills"></spline-viewer>
+        </div>
+      </div>
+
+      <div class="skills-grid-section" aria-label="Skills list" style="margin-top: 36px;">
+        <div class="skill-category">
+          <h3 class="skill-category-label">Languages</h3>
+          <div class="skill-tags">
+            <span class="backgroundcard">C#</span>
+            <span class="backgroundcard">Python</span>
+            <span class="backgroundcard">TypeScript</span>
+            <span class="backgroundcard">JavaScript</span>
+            <span class="backgroundcard">Java</span>
+            <span class="backgroundcard">SQL</span>
+            <span class="backgroundcard">HTML / CSS</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-category-label">Frameworks &amp; Libraries</h3>
+          <div class="skill-tags">
+            <span class="backgroundcard">Angular 18</span>
+            <span class="backgroundcard">.NET Core</span>
+            <span class="backgroundcard">React</span>
+            <span class="backgroundcard">ML.NET</span>
+            <span class="backgroundcard">Entity Framework Core</span>
+            <span class="backgroundcard">PrimeNG</span>
+            <span class="backgroundcard">Unity</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-category-label">Cloud &amp; DevOps</h3>
+          <div class="skill-tags">
+            <span class="backgroundcard">Azure AD / MSAL</span>
+            <span class="backgroundcard">Azure DevOps</span>
+            <span class="backgroundcard">AWS</span>
+            <span class="backgroundcard">GitHub Actions</span>
+            <span class="backgroundcard">CI/CD</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-category-label">Tools</h3>
+          <div class="skill-tags">
+            <span class="backgroundcard">SQL Server</span>
+            <span class="backgroundcard">Figma</span>
+            <span class="backgroundcard">Jira / Agile</span>
+            <span class="backgroundcard">ServiceNow</span>
+            <span class="backgroundcard">Spline3D</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CERTIFICATIONS ─────────────────────── -->
+    <section id="certifications" aria-labelledby="certs-heading">
+      <h2 class="section-heading" id="certs-heading">Certifications</h2>
+      <div class="certs-grid">
+
+        <div class="cert-card">
+          <div class="cert-icon" aria-hidden="true">🤖</div>
+          <div class="cert-info">
+            <h3 class="cert-title">Building AI-Powered Apps with .NET (ML.NET)</h3>
+            <p class="cert-issuer">Packt &amp; Coursera</p>
+            <p class="cert-date">May 2026</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon" aria-hidden="true">⚙️</div>
+          <div class="cert-info">
+            <h3 class="cert-title">GitHub Actions for DevOps CI/CD</h3>
+            <p class="cert-issuer">Packt &amp; Coursera</p>
+            <p class="cert-date">May 2026</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon" aria-hidden="true">🌐</div>
+          <div class="cert-info">
+            <h3 class="cert-title">Foundations of Coding Full-Stack</h3>
+            <p class="cert-issuer">Microsoft &amp; Coursera</p>
+            <p class="cert-date">May 2026</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon" aria-hidden="true">☁️</div>
+          <div class="cert-info">
+            <h3 class="cert-title">Microsoft Azure Fundamentals (AZ-900)</h3>
+            <p class="cert-issuer">Microsoft</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon" aria-hidden="true">🐍</div>
+          <div class="cert-info">
+            <h3 class="cert-title">PCEP — Python Certified Entry-Level Programmer</h3>
+            <p class="cert-issuer">Python Institute</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── GALLERY ────────────────────────────── -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <h2 class="section-heading" id="gallery-heading">My Art</h2>
+      <p class="gallery-intro">3D renders, concept sketches, and game UI work — I do this for fun.</p>
+
+      <div class="gallery-grid-container">
+        <div class="art-img">
+          <img src="static/testing.png" alt="3D render of a music store interior — shelving, instruments, warm lighting">
+          <p>3D render — music store simulator</p>
+        </div>
+        <div class="art-img">
+          <img src="static/sketch.jpg" alt="Mini character concept sketch">
+          <p>Mini concept sketch</p>
+        </div>
+        <div class="art-img">
+          <img src="static/yFmWQe.png" alt="Game UI mockup with purple colour palette">
+          <p>Game UI</p>
+        </div>
+        <div class="art-img">
+          <img src="static/9QbiXQ.png" alt="Illustration featuring plants">
+          <p>Can you tell I love plants?</p>
+        </div>
+        <div class="art-img">
+          <img src="static/floors.png" alt="3D Blender donut render">
+          <p>The classic Blender donut</p>
+        </div>
+        <div class="art-img">
+          <img src="static/image.png" alt="Digital art piece">
+        </div>
+        <div class="art-img">
+          <img src="static/music.png" alt="Music-themed digital art">
+        </div>
+        <div class="art-img">
+          <img src="static/platforms.png" alt="Game platform level design">
+        </div>
+        <div class="art-img">
+          <img src="static/extras.png" alt="Assorted material and texture studies">
+          <p>Material studies</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ────────────────────────────── -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="formbg">
+        <div class="Form">
+          <form id="contactForm" novalidate>
+            <h2 id="contact-heading">Get in Touch</h2>
+            <p class="form-intro">Whether you have a role, a project, or just want to chat — I'd love to hear from you.</p>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Say hello..." required></textarea>
+            </div>
+            <button class="learn-more" type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Built by Ronniesha Tirumalasetty &nbsp;·&nbsp;
+      <a href="https://github.com/macr0nnie" target="_blank" rel="noopener">GitHub</a> &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/ronniesha" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </footer>
 
   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
   <script src="scripts.js"></script>
-  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.28/build/spline-viewer.js"></script>
-</body>
+  <script>
+    // Lazy-load Spline only when skills section scrolls into view
+    const splineObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const script = document.createElement('script');
+          script.type = 'module';
+          script.src = 'https://unpkg.com/@splinetool/viewer@1.9.28/build/spline-viewer.js';
+          document.body.appendChild(script);
+          observer.disconnect();
+        }
+      });
+    }, { rootMargin: '200px' });
 
+    const skillsSection = document.getElementById('skills');
+    if (skillsSection) splineObserver.observe(skillsSection);
+
+    // Hide placeholder once Spline scene fires its load event
+    document.addEventListener('load', () => {
+      const viewer = document.querySelector('spline-viewer');
+      const placeholder = document.getElementById('splinePlaceholder');
+      if (viewer && placeholder) {
+        viewer.addEventListener('load', () => {
+          placeholder.style.opacity = '0';
+          setTimeout(() => placeholder.remove(), 400);
+        });
+      }
+    }, { once: true, capture: true });
+
+    // Highlight active nav link on scroll
+    const sections = document.querySelectorAll('section[id], header');
+    const navLinks = document.querySelectorAll('.sidebar nav a[href^="#"]');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.removeAttribute('aria-current');
+            link.classList.remove('nav-active');
+            if (link.getAttribute('href') === '#' + entry.target.id) {
+              link.setAttribute('aria-current', 'section');
+              link.classList.add('nav-active');
+            }
+          });
+        }
+      });
+    }, { threshold: 0.35 });
+    sections.forEach(s => observer.observe(s));
+  </script>
+</body>
 
 </html>
