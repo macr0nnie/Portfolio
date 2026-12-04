@@ -5,7 +5,7 @@ if (window.emailjs) emailjs.init('bQTGHZcklzYHbUzby');
 
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
-  if (!form.reportValidity()) return; // browser checks required fields and email format
+  if (!form.reportValidity()) return;
   if (!window.emailjs) {
     status.textContent = 'The form is offline right now. Please reach me on LinkedIn.';
     return;
