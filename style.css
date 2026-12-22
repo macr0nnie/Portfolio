@@ -161,7 +161,7 @@ img {
 .sidebar nav ul li a {
   display: block;
   padding: 9px 14px;
-  color: white;
+  color: var(--gray-800);
   font-size: 0.92rem;
   font-weight: 500;
   border-radius: 8px;
@@ -169,8 +169,8 @@ img {
 }
 
 .sidebar nav ul li a:hover {
-  background: rgba(255, 255, 255, 0.22);
-  color: #e0faf5;
+  background: rgba(255, 255, 255, 0.35);
+  color: var(--gray-800);
   padding-left: 20px;
 }
 
@@ -200,7 +200,7 @@ header {
   font-family: "Rampart One", cursive;
   font-size: 3.8rem;
   margin: 0 0 12px;
-  -webkit-text-fill-color: var(--purple-300);
+  -webkit-text-fill-color: var(--purple-700);
   text-shadow: 2px 3px 0 rgba(90, 40, 140, 0.18);
   letter-spacing: 0.02em;
 }
@@ -794,7 +794,7 @@ button:hover {
 }
 
 .cta-primary {
-  background: var(--purple-500);
+  background: var(--purple-700);
   color: white;
   box-shadow: 0 4px 14px rgba(168, 85, 247, 0.35);
 }
@@ -1027,8 +1027,8 @@ button:hover {
 
 /* ── NAV ACTIVE STATE ──────────────────────── */
 .sidebar nav a.nav-active {
-  background: rgba(255, 255, 255, 0.25);
-  color: white;
+  background: rgba(255, 255, 255, 0.4);
+  color: var(--gray-800);
   font-weight: 600;
 }
 
@@ -1091,4 +1091,22 @@ button:hover {
   .WebpageHeading { font-size: 2rem; }
   .section-heading { font-size: 1.8rem; }
   .skills-grid-section { grid-template-columns: 1fr; }
+}
+
+/* ── CONTACT FORM STATUS + PROJECT LINKS ───── */
+.form-status { margin-top: 12px; min-height: 1.4em; color: var(--gray-700); }
+.project-links a { color: var(--purple-700); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ── DESIGN PASS: consistent rhythm ───────────
+   One content width and left-aligned headings for every section;
+   Lofi Life is the featured project, the other two sit side by side. */
+main > section { max-width: 1050px; margin-left: auto; margin-right: auto; }
+main > section > h2 { text-align: left; display: block; width: fit-content; }
+.gallery-intro { text-align: left; }
+
+.grid-row > .grid-cell:first-child { grid-column: 1 / -1; }
+@media (min-width: 901px) {
+  .grid-row > .grid-cell:first-child .project-card { flex-direction: row; }
+  .grid-row > .grid-cell:first-child .project-image { width: 48%; height: auto; min-height: 260px; object-fit: cover; }
+  .grid-row > .grid-cell:first-child .project-info { align-self: center; }
 }
